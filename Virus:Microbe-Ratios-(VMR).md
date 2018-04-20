@@ -1,7 +1,7 @@
 # Virus:Microbe Ratios (VMR)
 ### Background
 * understanding of the VMR relationship is important, as it underpins our ability to build predictive models
-* From Wigington thesis, 2017 (below): "Evaluation of dynamic ecological models often uses the ratio of viruses to hosts to assess the suitability of underlying mechanisms. Over the past 30 years, describing viruses as ten time more abundant that microbes has become a de facto standard in both empirical and theoretical practice"
+* From Wigington thesis, 2017 (below): _"Evaluation of dynamic ecological models often uses the ratio of viruses to hosts to assess the suitability of underlying mechanisms. Over the past 30 years, describing viruses as ten time more abundant that microbes has become a de facto standard in both empirical and theoretical practice"_
 * for decades, thought to be 10:1 as a rule of thumb, consistent with "most" environments examined...though no systematic meta-analysis, until...
 
 ### Papers
