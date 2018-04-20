@@ -1,7 +1,7 @@
 # Virus:Microbe Ratios (VMR)
 ### Background
 * understanding of the VMR relationship is important, as it underpins our ability to build predictive models
-* for decades, thought to be 10:1 as a rule of thumb, consistent with "most" environments examined...though no systematic meta-evaluation, until...
+* for decades, thought to be 10:1 as a rule of thumb, consistent with "most" environments examined...though no systematic meta-analysis, until...
 
 ### Papers
 * [Wigington et al., 2016. Re-examination of the relationship between marine virus and microbial cell abundances](https://www.nature.com/articles/nmicrobiol201524)
