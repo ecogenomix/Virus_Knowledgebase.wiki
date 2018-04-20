@@ -2,7 +2,7 @@ We can use this space to share documents around different topics of viral (or mi
 
 See the index to the right. Feel free to add topics and resources as you are inspired.
 
-Here is a list of topics we started discussing last fall. These will hopefully develop into their own pages, or parts of pages, as folks learn more about these topics.
+Here is a list of topics we started discussing last fall. These will hopefully develop into their own pages, or parts of pages, as folks learn more about these topics. Add topics you'd like to learn about here. We can use this to focus our next round of lab meetings.
 
 * concentrating viruses for sequencing and other applications: iron chloride flocculation, tangential flow filtration
 * counting viruses: microscopy, flow cytometry, plaque assays
