@@ -6,6 +6,8 @@
 ### Papers
 * [Wigington et al., 2016. Re-examination of the relationship between marine virus and microbial cell abundances](https://www.nature.com/articles/nmicrobiol201524)
     * found a non-linear, power-law V:M relationship  for the first time, not 10:1
+* Also, [Wigington's thesis, 2017](https://smartech.gatech.edu/handle/1853/59195)
+    * _"Not only is the ability to predict virus densities from microbe densities improved by the power-law model but further analyses describe how the virus densities vary across microbial densities, highlighting that the power-law model is most reliable when predicting virus densities of low-microbe density samples."_
 * [Knowles et al., 2016. Lytic to temperate switching of viral communities](https://www.nature.com/articles/nature17193)
     * proposed "Piggyback-the-Winner" model to explain non-linear VMR
     * this model suggests "virus-to-microbial cell ratio decreases with microbial cell density (due to viruses transitioning from lytis to lysogeny), rather than remaining fixed", as the 10:1 general belief implies
